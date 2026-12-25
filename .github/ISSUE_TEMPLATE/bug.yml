@@ -1,0 +1,26 @@
+name: 缺陷报告 · Bug report
+description: 提供最小复现步骤和预期结果。 Share a minimal reproduction.
+body:
+  - type: markdown
+    attributes:
+      value: 请移除敏感信息。漏洞请私下报告。 Remove sensitive information and report vulnerabilities privately.
+  - type: input
+    id: environment
+    attributes:
+      label: 版本与环境 · Version and environment
+      placeholder: e.g. release tag, OS, runtime
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤 · Steps to reproduce
+      description: 请用虚构数据说明输入与操作。 Use synthetic inputs.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 预期与实际结果 · Expected and actual results
+    validations:
+      required: true

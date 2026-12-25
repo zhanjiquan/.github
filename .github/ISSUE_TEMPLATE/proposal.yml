@@ -1,0 +1,20 @@
+name: 改进建议 · Proposal
+description: 描述使用场景和验收标准。 Describe the use case and success criteria.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 谁遇到了什么问题？ · Who is affected and how?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 怎样确认问题解决？ · What would success look like?
+      description: 请给出一组示例输入与预期结果。 Include an example input and expected result.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 已考虑的方案与取舍 · Options and trade-offs
